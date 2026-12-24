@@ -166,7 +166,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$PEGION has no address yet. It will appear on https://pegion.xyz/token first; any other token with this name is not ours. Credits do not need it, and it has no promised value. Token features (Concept, not built): a larger seller kit with several services and statistics.
+$PEGION is the PEGION token on Robinhood Chain. Its only address is `0x9649e0adc008a473ff42dc11d60c3c55b8ba73b8`, also shown on https://pegion.xyz/token; any other token with this name is not ours. Credits do not need it, and it has no promised value. Token features (Concept, not built): a larger seller kit with several services and statistics.
 
 ## Deploy your own
 

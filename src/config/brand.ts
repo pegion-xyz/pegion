@@ -2,8 +2,8 @@
 // To publish the token contract address, replace the value of CA below. The header, the footer, the token page and every
 // explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
-/** Contract address of the $PEGION token on Robinhood Chain. "TBA" until the token exists. */
-const CA: string = "TBA";
+/** Contract address of the $PEGION token on Robinhood Chain. Any value that is not an address reads as "not launched yet". */
+const CA: string = "0x9649e0adc008a473ff42dc11d60c3c55b8ba73b8";
 
 /** True once the domain serves this site. While false, pages carry noindex. */
 export const DOMAIN_LIVE = true;
