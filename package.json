@@ -1,0 +1,48 @@
+{
+  "name": "pegion",
+  "license": "MIT",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p 7500",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "NODE_OPTIONS=--conditions=react-server tsx --test src/lib/*.test.ts src/lib/feeds/*.test.ts src/lib/server/*.test.ts src/lib/credits/*.test.ts seller-kit/test/*.test.ts",
+    "contracts:artifacts": "node scripts/contracts-artifacts.mjs",
+    "assets": "node scripts/make-assets.mjs",
+    "verify-deployment": "node scripts/verify-deployment.mjs",
+    "seller": "node seller-kit/server.ts"
+  },
+  "dependencies": {
+    "@cloudflare/blindrsa-ts": "0.4.6",
+    "@walletconnect/ethereum-provider": "^2.25.0",
+    "next": "16.5.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "redis": "^6.3.0",
+    "server-only": "^0.0.1",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "6.2.9",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.0",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "es-toolkit": "1.53.1",
+    "semver@>=7.0.0 <7.8.6": "7.8.6",
+    "@reown/appkit-wallet": {
+      "zod": "4.6.7"
+    }
+  }
+}
